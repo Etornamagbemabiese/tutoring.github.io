@@ -1,0 +1,196 @@
+.experience-page {
+    padding-bottom: var(--section-space, 5rem);
+}
+
+.experience-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(8rem, 12rem);
+    align-items: center;
+    gap: clamp(1.75rem, 5vw, 5rem);
+    padding-block: clamp(2.5rem, 8vw, 6rem) clamp(2rem, 5vw, 4rem);
+}
+
+.experience-intro h1 {
+    margin: 0 0 0.75rem;
+    font: 500 clamp(2.8rem, 7vw, 5.25rem)/0.98 var(--serif, Georgia, serif);
+    color: var(--ink, #1b2430);
+}
+
+.experience-intro p {
+    max-width: 43ch;
+    margin: 0;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--muted, #53616e);
+}
+
+.experience-portrait {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 12 / 11;
+    object-fit: cover;
+    object-position: center 34%;
+}
+
+.experience-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin-top: 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.experience-jump a {
+    color: var(--blue, #215783);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.experience-group {
+    padding-block: 0;
+    scroll-margin-top: 6rem;
+}
+
+.experience-group + .experience-group {
+    margin-top: clamp(3rem, 7vw, 5rem);
+}
+
+.experience-group h2 {
+    margin: 0 0 0.875rem;
+    color: var(--ink, #1b2430);
+    font: 500 clamp(1.7rem, 4vw, 2.5rem)/1.15 var(--serif, Georgia, serif);
+}
+
+.experience-rows {
+    border-top: 1px solid var(--rule, #d3dbe0);
+}
+
+.experience-row {
+    border-bottom: 1px solid var(--rule, #d3dbe0);
+    scroll-margin-top: 6rem;
+}
+
+.experience-row > summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(10rem, 28%) 1.375rem;
+    align-items: start;
+    column-gap: clamp(0.75rem, 2vw, 2rem);
+    padding: 1rem 0;
+    list-style: none;
+    cursor: pointer;
+    color: var(--ink, #1b2430);
+}
+
+.experience-row > summary::-webkit-details-marker {
+    display: none;
+}
+
+.experience-row > summary:focus-visible {
+    outline: 2px solid var(--blue, #215783);
+    outline-offset: 3px;
+}
+
+.experience-row > summary:hover .experience-role,
+.experience-row > summary:focus-visible .experience-role {
+    color: var(--blue, #215783);
+}
+
+.experience-title,
+.experience-meta {
+    display: grid;
+    gap: 0.25rem;
+}
+
+.experience-role {
+    font: 600 clamp(1.125rem, 2.3vw, 1.5rem)/1.2 var(--serif, Georgia, serif);
+}
+
+.experience-organization,
+.experience-meta {
+    color: var(--muted, #53616e);
+    font: 400 0.875rem/1.45 var(--sans, Arial, sans-serif);
+}
+
+.experience-date {
+    color: var(--ink, #1b2430);
+    font-variant-numeric: tabular-nums;
+}
+
+.experience-disclosure {
+    display: grid;
+    place-items: center;
+    width: 1.375rem;
+    height: 1.375rem;
+    color: var(--blue, #215783);
+}
+
+.experience-disclosure::before,
+.experience-disclosure::after {
+    content: "";
+    grid-area: 1 / 1;
+    width: 0.75rem;
+    height: 1px;
+    background-color: currentColor;
+}
+
+.experience-disclosure::after {
+    transform: rotate(90deg);
+}
+
+.experience-row[open] .experience-disclosure::after {
+    display: none;
+}
+
+.experience-description {
+    max-width: 67ch;
+    padding: 0.2rem 0 1.25rem;
+    color: var(--ink, #1b2430);
+    line-height: 1.65;
+}
+
+.experience-description p {
+    margin: 0;
+}
+
+.experience-description p + p {
+    margin-top: 0.6rem;
+}
+
+@media (max-width: 40rem) {
+    .experience-intro {
+        grid-template-columns: minmax(0, 1fr) minmax(5rem, 24%);
+        align-items: start;
+        gap: 0.875rem;
+    }
+
+    .experience-intro h1 {
+        font-size: clamp(2rem, 8.75vw, 3.5rem);
+    }
+
+    .experience-intro p {
+        font-size: 1rem;
+    }
+
+    .experience-portrait {
+        margin-top: 0.125rem;
+        aspect-ratio: 4 / 5;
+    }
+
+    .experience-row > summary {
+        grid-template-columns: minmax(0, 1fr) 1.375rem;
+        row-gap: 0.5rem;
+    }
+
+    .experience-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.15rem 0.75rem;
+        grid-column: 1;
+    }
+
+    .experience-disclosure {
+        grid-column: 2;
+        grid-row: 1;
+    }
+}

@@ -1,47 +1,10 @@
-// Portfolio - Etornam Agbemabiese
-// Clean, focused interactions
-
 document.addEventListener('DOMContentLoaded', () => {
-    initNavigation();
+    document.documentElement.classList.add('js');
     initMobileMenu();
-    initSmoothScroll();
-    initExperienceCards();
     initBlogControls();
-    initScrollAnimations();
     initGallery();
 });
 
-// Set active nav link based on current page
-function initNavigation() {
-    const navLinks = document.querySelectorAll('.nav-link');
-    let currentPage = window.location.pathname.split('/').pop();
-    if (!currentPage || currentPage === '') currentPage = 'index.html';
-
-    navLinks.forEach(link => {
-        const href = link.getAttribute('href');
-        if (href === currentPage) {
-            link.classList.add('active');
-            link.setAttribute('aria-current', 'page');
-        } else {
-            link.classList.remove('active');
-            link.removeAttribute('aria-current');
-        }
-    });
-
-    // Navbar scroll effect
-    const navbar = document.querySelector('.navbar');
-    if (navbar) {
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.style.boxShadow = '0 1px 3px rgba(15, 23, 42, 0.06)';
-            } else {
-                navbar.style.boxShadow = 'none';
-            }
-        });
-    }
-}
-
-// Mobile menu toggle
 function initMobileMenu() {
     const navToggle = document.querySelector('.nav-toggle');
     const navMenu = document.querySelector('.nav-menu');
@@ -49,96 +12,33 @@ function initMobileMenu() {
     if (!navToggle || !navMenu) return;
 
     const setMobileMenu = (open) => {
-        navToggle.classList.toggle('active', open);
         navMenu.classList.toggle('active', open);
         navToggle.setAttribute('aria-expanded', String(open));
-        document.body.style.overflow = open ? 'hidden' : '';
     };
 
-    navToggle.addEventListener('click', (e) => {
-        e.stopPropagation();
+    navToggle.addEventListener('click', () => {
         setMobileMenu(!navMenu.classList.contains('active'));
     });
 
-    document.querySelectorAll('.nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-            setMobileMenu(false);
-        });
+    navMenu.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => setMobileMenu(false));
     });
 
-    document.addEventListener('click', (e) => {
-        if (!navToggle.contains(e.target) && !navMenu.contains(e.target)) {
+    document.addEventListener('click', (event) => {
+        if (!navToggle.contains(event.target) && !navMenu.contains(event.target)) {
             setMobileMenu(false);
         }
     });
-}
 
-// Smooth scroll for anchor links
-function initSmoothScroll() {
-    document.querySelectorAll('a[href^="#"]').forEach(link => {
-        link.addEventListener('click', (e) => {
-            const targetId = link.getAttribute('href');
-            if (targetId === '#') return;
-
-            const target = document.querySelector(targetId);
-            if (target) {
-                e.preventDefault();
-                const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
-            }
-        });
-    });
-}
-
-// Scroll-triggered animations
-function initScrollAnimations() {
-    const elements = document.querySelectorAll(
-        '.skill-category, .achievement-item, .value-item, .contact-item, .education-item, .experience-card'
-    );
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
-            }
-        });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    elements.forEach((el, i) => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(20px)';
-        el.style.transition = `opacity 0.5s ease ${i * 0.05}s, transform 0.5s ease ${i * 0.05}s`;
-        observer.observe(el);
-    });
-}
-
-// Experience card flip - global for experience.html
-function flipCard(card) {
-    if (card && card.classList) {
-        const expanded = card.classList.toggle('flipped');
-        card.setAttribute('aria-expanded', String(expanded));
-    }
-}
-
-function initExperienceCards() {
-    document.querySelectorAll('.experience-card').forEach(card => {
-        const company = card.querySelector('.card-front .card-title')?.textContent.trim();
-        const position = card.querySelector('.card-front .card-position')?.textContent.trim();
-        card.setAttribute('role', 'button');
-        card.setAttribute('tabindex', '0');
-        card.setAttribute('aria-expanded', String(card.classList.contains('flipped')));
-        if (company || position) {
-            card.setAttribute('aria-label', [position, company].filter(Boolean).join(' at '));
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+            setMobileMenu(false);
+            navToggle.focus();
         }
-
-        card.addEventListener('keydown', event => {
-            if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault();
-                flipCard(card);
-            }
-        });
     });
+
+    const desktop = window.matchMedia('(min-width: 53.01rem)');
+    desktop.addEventListener('change', () => setMobileMenu(false));
 }
 
 function initBlogControls() {

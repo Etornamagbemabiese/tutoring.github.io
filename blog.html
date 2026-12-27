@@ -5,19 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Blog - Reflections on internships, venture capital, leadership, and global experiences from Etornam Agbemabiese.">
     <title>Blog - Etornam Agbemabiese</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;650;700&amp;display=swap" rel="stylesheet">
 </head>
-<body>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="index.html" class="logo-link">
-                    <span class="logo-text">EA</span>
+                    <span class="logo-text">Etornam Agbemabiese</span>
                 </a>
             </div>
             <div class="nav-menu" id="nav-menu">
@@ -25,7 +26,7 @@
                 <a href="about.html" class="nav-link">About</a>
                 <a href="experience.html" class="nav-link">Experience</a>
                 <a href="education.html" class="nav-link">Education</a>
-                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="blog.html" class="nav-link active" aria-current="page">Blog</a>
                 <a href="gallery.html" class="nav-link">Gallery</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
@@ -37,60 +38,42 @@
         </div>
     </nav>
 
-    <main>
-    <!-- Hero Section -->
-    <section class="hero">
+    <main id="main-content">
+    <header class="hero hero-plain">
         <div class="hero-container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <div class="hero-greeting">
-                        <span class="greeting-text">Notes from the journey</span>
-                    </div>
-                    <h1 class="hero-name">
-                        <span class="name-first">The</span>
-                        <span class="name-last">Blog</span>
-                    </h1>
+                    <h1 class="hero-name">Blog</h1>
                     <div class="hero-description">
-                        <p>Reflections on internships, venture capital, leadership, and experiences from Chapel Hill to Accra to Cape Town to Denver. These entries chronicle the lessons, people, and moments shaping my journey.</p>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-container">
-                        <img src="Headshot2.jpg" alt="Etornam Agbemabiese" class="profile-img" style="object-position: center 35%;">
-                        <div class="image-overlay"></div>
+                        <p>I write about what I'm learning at Carolina, at work, and from the people I meet outside of Chapel Hill.</p>
                     </div>
                 </div>
             </div>
         </div>
-    </section>
+    </header>
 
     <!-- Blog Section -->
-    <section class="blog-section">
+    <section class="blog-section" aria-label="Posts">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">All Entries</h2>
-                <p class="section-subtitle">Filter by topic, or browse the full journey</p>
-            </div>
-
-            <div class="blog-filters">
-                <button class="filter-btn active" onclick="filterBlog('all', this)">All</button>
-                <button class="filter-btn" onclick="filterBlog('career', this)">Career</button>
-                <button class="filter-btn" onclick="filterBlog('leadership', this)">Leadership</button>
-                <button class="filter-btn" onclick="filterBlog('venture', this)">Venture Capital</button>
-                <button class="filter-btn" onclick="filterBlog('global', this)">Global</button>
-                <button class="filter-btn" onclick="filterBlog('milestones', this)">Milestones</button>
-                <button class="filter-btn" onclick="filterBlog('entrepreneurship', this)">Entrepreneurship</button>
+            <div class="blog-filters" role="group" aria-label="Filter posts by topic">
+                <button type="button" class="filter-btn active" onclick="filterBlog('all', this)">All</button>
+                <button type="button" class="filter-btn" onclick="filterBlog('career', this)">Career</button>
+                <button type="button" class="filter-btn" onclick="filterBlog('leadership', this)">Leadership</button>
+                <button type="button" class="filter-btn" onclick="filterBlog('venture', this)">Venture Capital</button>
+                <button type="button" class="filter-btn" onclick="filterBlog('global', this)">Global</button>
+                <button type="button" class="filter-btn" onclick="filterBlog('milestones', this)">Milestones</button>
+                <button type="button" class="filter-btn" onclick="filterBlog('entrepreneurship', this)">Entrepreneurship</button>
             </div>
 
             <div class="blog-grid">
 
                 <!-- December 2026 — Puerto Rico immersion -->
-                <article class="blog-card featured-post" data-category="global">
+                <article id="puerto-rico" class="blog-card featured-post" data-category="global">
                     <div class="blog-card-top">
                         <span class="blog-tag">Global</span>
                         <time class="blog-date" datetime="2026-12">December 2026</time>
                     </div>
-                    <h3 class="blog-title">Entrepreneurship and Community in Puerto Rico</h3>
+                    <h2 class="blog-title">Entrepreneurship and Community in Puerto Rico</h2>
                     <p class="blog-excerpt">As part of a UNC Kenan-Flagler Global Immersion Elective, I traveled to Puerto Rico to learn how entrepreneurs and community leaders are shaping the island's economy.</p>
                     <div class="blog-full">
                         <p>We visited Invest Puerto Rico, met entrepreneurs building businesses around local traditions, and took part in a service project at a school. The trip made me think about how investment can create opportunities while supporting the communities and culture that make those businesses possible.</p>
@@ -102,12 +85,12 @@
                 </article>
 
                 <!-- November 2026 — Student AI Advisory Group -->
-                <article class="blog-card" data-category="leadership">
+                <article id="student-ai" class="blog-card" data-category="leadership">
                     <div class="blog-card-top">
                         <span class="blog-tag">Leadership</span>
                         <time class="blog-date" datetime="2026-11">November 2026</time>
                     </div>
-                    <h3 class="blog-title">What Business Students Need to Know About AI</h3>
+                    <h2 class="blog-title">What Business Students Need to Know About AI</h2>
                     <p class="blog-excerpt">I brought lessons from my summer at DaVita to UNC Kenan-Flagler's inaugural Student AI Advisory Group.</p>
                     <div class="blog-full">
                         <p>One question from the group stuck with me. When AI gives you an answer in seconds, how do you decide whether it is good enough to act on? I would like business students to get more practice checking the evidence and explaining their decisions to someone who might make a different call.</p>
@@ -119,12 +102,12 @@
                 </article>
 
                 <!-- August 2026 — DaVita internship recap -->
-                <article class="blog-card" data-category="career">
+                <article id="davita-redwoods" class="blog-card" data-category="career">
                     <div class="blog-card-top">
                         <span class="blog-tag">Career</span>
                         <time class="blog-date" datetime="2026-08">August 2026</time>
                     </div>
-                    <h3 class="blog-title">What I Learned About AI Strategy at DaVita</h3>
+                    <h2 class="blog-title">What I Learned About AI Strategy at DaVita</h2>
                     <p class="blog-excerpt">During ten weeks with DaVita's Redwoods Leadership Development Program, I evaluated AI use cases and built a library of reusable prompts for analysts.</p>
                     <div class="blog-full">
                         <p>I developed a framework for prioritizing AI projects and built the Analyst Prompt Bench around tasks people already performed. Conversations with teammates helped me see which tools could save them time and what it would take for them to use those tools in their daily work.</p>
@@ -141,7 +124,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">July 2026</span>
                     </div>
-                    <h3 class="blog-title">Week 7 at DaVita: Reflections on Growth</h3>
+                    <h2 class="blog-title">Week 7 at DaVita: Reflections on Growth</h2>
                     <p class="blog-excerpt">As I begin Week 7 of my internship at DaVita Kidney Care, I have been reflecting on how much I have learned and grown throughout the summer.</p>
                     <div class="blog-full">
                         <p>Over the past several weeks, I have gained hands-on experience supporting an AI strategy initiative, conducting stakeholder interviews, evaluating technology use cases, and translating business needs into practical recommendations. The experience has strengthened my ability to ask thoughtful questions, communicate clearly, and approach complex problems with greater confidence.</p>
@@ -158,7 +141,7 @@
                 <!-- June 2026 — DaVita cohort -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">June 2026</span></div>
-                    <h3 class="blog-title">Starting the Summer with DaVita Redwoods</h3>
+                    <h2 class="blog-title">Starting the Summer with DaVita Redwoods</h2>
                     <p class="blog-excerpt">Forty interns arrived at DaVita's Village in Denver to begin a ten-week summer of learning, relationships, and real-world impact.</p>
                     <div class="blog-full"><p>I was excited to join the Redwoods Leadership Development Program cohort and get to work alongside such a talented group. The kickoff set the tone for a summer centered on growth, collaboration, and meaningful work.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7473577890408779779/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -167,7 +150,7 @@
                 <!-- May 2026 — MBSA reflection -->
                 <article class="blog-card" data-category="leadership">
                     <div class="blog-card-top"><span class="blog-tag">Leadership</span><span class="blog-date">May 2026</span></div>
-                    <h3 class="blog-title">Creating Spaces for Connection</h3>
+                    <h2 class="blog-title">Creating Spaces for Connection</h2>
                     <p class="blog-excerpt">The Minority Business Student Alliance brought students, alumni, and professionals together through a networking event, the Black Innovators Conference, and an intimate closing dinner.</p>
                     <div class="blog-full"><p>I was inspired by what the team built. Experiences like these show what becomes possible when people intentionally create spaces for mentorship, collaboration, honest conversation, and new relationships.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7459689334451949568/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -179,7 +162,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">May 2026</span>
                     </div>
-                    <h3 class="blog-title">A Semester of Growth: STAR, Data Science &amp; Global Perspectives</h3>
+                    <h2 class="blog-title">A Semester of Growth: STAR, Data Science &amp; Global Perspectives</h2>
                     <p class="blog-excerpt">As the semester came to a close and I prepared to start my summer at DaVita's Redwoods Leadership Development Program, I reflected on how much I grew academically and professionally over the past few months at UNC.</p>
                     <div class="blog-full">
                         <p>This semester challenged me both technically and strategically through courses like STOR 320: Methods and Models of Data Science, where I strengthened my foundation in data analysis, modeling, regression, clustering, and algorithmic thinking, and COMP 211: Systems Fundamentals, which deepened my understanding of systems-level computing and problem-solving.</p>
@@ -199,7 +182,7 @@
                         <span class="blog-tag">Global</span>
                         <span class="blog-date">May 2026</span>
                     </div>
-                    <h3 class="blog-title">Lessons from Cape Town: Consulting with Heart</h3>
+                    <h2 class="blog-title">Lessons from Cape Town: Consulting with Heart</h2>
                     <p class="blog-excerpt">I returned from an incredible experience in Cape Town, South Africa, through the partnership between UNC Kenan-Flagler and TSIBA Business School. This trip challenged me, inspired me, and reshaped the way I think about leadership, consulting, entrepreneurship, and human connection.</p>
                     <div class="blog-full">
                         <p>From the moment we arrived, the warmth and energy from the TSIBA students stood out immediately. Their compassion, hospitality, and sense of community reminded me how powerful intentional relationships and support systems can be.</p>
@@ -220,7 +203,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">May 2026</span>
                     </div>
-                    <h3 class="blog-title">The Power of Small Actions</h3>
+                    <h2 class="blog-title">The Power of Small Actions</h2>
                     <p class="blog-excerpt">I had the opportunity to attend the All-Collegiate Meeting with the Durham Collegiate Institute through The Institute for Responsible Citizenship in Charlotte, alongside students from across the country.</p>
                     <div class="blog-full">
                         <p>What stood out to me most was how often we underestimate the impact of our actions in real time. Small decisions, conversations, and moments of belief in others can shape outcomes far beyond what we ever see.</p>
@@ -239,7 +222,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">May 2026</span>
                     </div>
-                    <h3 class="blog-title">Africa Night: A Sold-Out Finale</h3>
+                    <h2 class="blog-title">Africa Night: A Sold-Out Finale</h2>
                     <p class="blog-excerpt">Africa Night was a powerful way to close out my tenure as Vice President of the UNC African Students Association — a completely sold-out event celebrating African culture, storytelling, and community on campus.</p>
                     <div class="blog-full">
                         <p>Alongside Joseph Warioba, Betsy George, and Oluwole Omolafe, I had the privilege of helping organize the event. Seeing the energy in the room, the pride in the performances, and the way people connected to the culture we were showcasing made all the late nights and planning meetings worth it. I also had the chance to step on stage and act in the play, which gave me a full-circle perspective on what it means to build something that others can experience and feel connected to.</p>
@@ -260,7 +243,7 @@
                 <!-- March 2026 — Cape Town announcement -->
                 <article class="blog-card" data-category="global">
                     <div class="blog-card-top"><span class="blog-tag">Global</span><span class="blog-date">March 2026</span></div>
-                    <h3 class="blog-title">Preparing to Lead Differently in Cape Town</h3>
+                    <h2 class="blog-title">Preparing to Lead Differently in Cape Town</h2>
                     <p class="blog-excerpt">I was selected for UNC Kenan-Flagler's Global Immersion Elective, “Learning to Lead Differently to Make a Difference,” in Cape Town, South Africa.</p>
                     <div class="blog-full"><p>The program promised a hands-on exploration of human-centered leadership, cross-cultural collaboration, and social entrepreneurship. I was especially excited to partner with TSIBA Business School students and learn from organizations working at the intersection of business and community impact.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7434991068976140288/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -272,7 +255,7 @@
                         <span class="blog-tag">Global</span>
                         <span class="blog-date">April 2026</span>
                     </div>
-                    <h3 class="blog-title">Inside Fido: Fintech &amp; Financial Inclusion in Accra</h3>
+                    <h2 class="blog-title">Inside Fido: Fintech &amp; Financial Inclusion in Accra</h2>
                     <p class="blog-excerpt">I had the opportunity to visit Fido in Accra, and it was one of the most insightful experiences I've had exploring the fintech space in Africa.</p>
                     <div class="blog-full">
                         <p>What stood out most to me was how Fido is rethinking access to credit. In markets where traditional systems like FICO Score don't fully apply, Fido is leveraging alternative data to build a more inclusive financial ecosystem. Their proprietary "Fido Score" is helping make the financially excluded visible and bankable.</p>
@@ -292,7 +275,7 @@
                         <span class="blog-tag">Global</span>
                         <span class="blog-date">April 2026</span>
                     </div>
-                    <h3 class="blog-title">Debating Africa's Future at Yale Model African Union</h3>
+                    <h2 class="blog-title">Debating Africa's Future at Yale Model African Union</h2>
                     <p class="blog-excerpt">I had the incredible opportunity to attend the Yale Model African Union Conference in Accra, Ghana — collaborating, debating, and exploring solutions to some of the most pressing challenges facing the African continent.</p>
                     <div class="blog-full">
                         <p>As a member of the Peace and Security Council, I engaged in discussions on Chinese and Russian intervention across the African continent, examining the complexities of foreign involvement, economic influence, and national sovereignty. These debates challenged me to think critically about the long-term implications of global partnerships and the importance of balancing development with political and security independence.</p>
@@ -311,7 +294,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">April 2026</span>
                     </div>
-                    <h3 class="blog-title">Gratitude at the Donors &amp; Scholars Celebration</h3>
+                    <h2 class="blog-title">Gratitude at the Donors &amp; Scholars Celebration</h2>
                     <p class="blog-excerpt">Grateful to have attended the Donors &amp; Scholars Celebration at the UNC Kenan-Flagler Undergraduate Business Program.</p>
                     <div class="blog-full">
                         <p>It was an incredible experience connecting with the donors, mentors, and fellow students who make opportunities like this possible. Hearing firsthand about the impact of scholarship support and the responsibility that comes with it was both humbling and motivating.</p>
@@ -326,7 +309,7 @@
                 <!-- February 2026 — YMAU announcement -->
                 <article class="blog-card" data-category="global">
                     <div class="blog-card-top"><span class="blog-tag">Global</span><span class="blog-date">February 2026</span></div>
-                    <h3 class="blog-title">Looking Ahead to Yale Model African Union</h3>
+                    <h2 class="blog-title">Looking Ahead to Yale Model African Union</h2>
                     <p class="blog-excerpt">I was excited to share that I would attend Yale Model African Union in Accra to discuss policy, economic development, regional collaboration, and leadership across Africa.</p>
                     <div class="blog-full"><p>As someone interested in the intersection of business, technology, venture capital, and Africa's future, I looked forward to learning from diverse perspectives and contributing to conversations about the continent's emerging opportunities and complex challenges.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7429917654473334784/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -338,7 +321,7 @@
                         <span class="blog-tag">Venture Capital</span>
                         <span class="blog-date">February 2026</span>
                     </div>
-                    <h3 class="blog-title">VCIC Fellowship at BYU: Venture Simulations in Provo</h3>
+                    <h2 class="blog-title">VCIC Fellowship at BYU: Venture Simulations in Provo</h2>
                     <p class="blog-excerpt">Grateful for the opportunity to participate in the VCIC Fellowship hosted at Brigham Young University in Provo, Utah — a day of venture capital simulations, founder evaluations, and investor-style due diligence.</p>
                     <div class="blog-full">
                         <p>Spending the day engaging alongside talented students was an incredibly valuable learning experience. The fast-paced nature of the sessions reinforced how important clear thinking, strong questioning, and collaborative decision-making are in early-stage investing.</p>
@@ -357,7 +340,7 @@
                         <span class="blog-tag">Venture Capital</span>
                         <span class="blog-date">February 2026</span>
                     </div>
-                    <h3 class="blog-title">VCIC South Regional at Rice: How Investors Really Think</h3>
+                    <h2 class="blog-title">VCIC South Regional at Rice: How Investors Really Think</h2>
                     <p class="blog-excerpt">I attended the VCIC South Regional at Rice University as a VCIC Fellow — an incredible experience that pushed my thinking about venture capital, investing, and founder evaluation.</p>
                     <div class="blog-full">
                         <p>One of my biggest takeaways was seeing how investors evaluate more than just metrics. Judges repeatedly emphasized that traction without clarity is fragile — strong numbers only matter if they reflect a repeatable and defensible business model. I also appreciated the strong focus on founder mindset, adaptability, and intellectual humility during due diligence conversations.</p>
@@ -376,7 +359,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">January 2026</span>
                     </div>
-                    <h3 class="blog-title">New Year, Big News: Joining DaVita as a Redwoods Summer Analyst</h3>
+                    <h2 class="blog-title">New Year, Big News: Joining DaVita as a Redwoods Summer Analyst</h2>
                     <p class="blog-excerpt">A couple of weeks ago, I had the opportunity to travel to Denver to explore the beautiful headquarters of DaVita — and I'm excited to share that I'll be joining the team this summer as a Redwoods Summer Analyst.</p>
                     <div class="blog-full">
                         <p>That visit made the mission, culture, and impact of DaVita feel very real. I'm incredibly grateful for the opportunity to learn in an environment that values people, data-driven decision-making, and purpose-driven work.</p>
@@ -395,7 +378,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">December 2025</span>
                     </div>
-                    <h3 class="blog-title">Fall Semester Reflections &amp; What's Next</h3>
+                    <h2 class="blog-title">Fall Semester Reflections &amp; What's Next</h2>
                     <p class="blog-excerpt">As the semester came to a close, I reflected on how transformative the fall was — from Financial Accounting and Corporate Finance to case competitions and two exciting program acceptances.</p>
                     <div class="blog-full">
                         <p>This semester, I dove deep into Financial Accounting, Corporate Finance, Operations Management, and Consulting Skills &amp; Frameworks. Each course pushed me to think more analytically, communicate more clearly, and approach complex problems with structure and rigor.</p>
@@ -412,7 +395,7 @@
                 <!-- November 2025 — Zellit team -->
                 <article class="blog-card" data-category="entrepreneurship">
                     <div class="blog-card-top"><span class="blog-tag">Entrepreneurship</span><span class="blog-date">November 2025</span></div>
-                    <h3 class="blog-title">Building Momentum with the Zellit Team</h3>
+                    <h2 class="blog-title">Building Momentum with the Zellit Team</h2>
                     <p class="blog-excerpt">I was excited to join a growing team working to turn Zellit's campus marketplace vision into a product students could trust and use.</p>
                     <div class="blog-full"><p>The milestone reinforced how much early-stage progress depends on the right people, shared belief, and a willingness to keep learning while building.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7388383231617892352/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -424,7 +407,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">November 2025</span>
                     </div>
-                    <h3 class="blog-title">SAS Discovery Day: Data, Analytics &amp; AI</h3>
+                    <h2 class="blog-title">SAS Discovery Day: Data, Analytics &amp; AI</h2>
                     <p class="blog-excerpt">I had the opportunity to attend SAS Discovery Day at the company's global headquarters in Cary, NC — touring the campus, sitting in on panels, and learning how SAS combines data, analytics, and AI to tackle real-world challenges.</p>
                     <div class="blog-full">
                         <p>From seeing their workplace culture firsthand to hearing about their technology's impact across industries, the experience was both eye-opening and inspiring.</p>
@@ -443,7 +426,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">November 2025</span>
                     </div>
-                    <h3 class="blog-title">AfroTech Houston: Representation in Tech</h3>
+                    <h2 class="blog-title">AfroTech Houston: Representation in Tech</h2>
                     <p class="blog-excerpt">I had the incredible opportunity to attend AfroTech in Houston, one of the largest gatherings of Black tech professionals, innovators, and entrepreneurs in the country.</p>
                     <div class="blog-full">
                         <p>Being surrounded by thousands of driven, creative, and ambitious individuals who are shaping the future of technology was nothing short of inspiring. From thought-provoking panels to meaningful conversations with founders, recruiters, and engineers, every moment reminded me of the power of representation and community in tech.</p>
@@ -458,7 +441,7 @@
                 <!-- October 2025 — Zellit pitch -->
                 <article class="blog-card" data-category="entrepreneurship">
                     <div class="blog-card-top"><span class="blog-tag">Entrepreneurship</span><span class="blog-date">October 2025</span></div>
-                    <h3 class="blog-title">Zellit at the Carolina Pitch Competition</h3>
+                    <h2 class="blog-title">Zellit at the Carolina Pitch Competition</h2>
                     <p class="blog-excerpt">I took Zellit to my first pitch competition, turning an idea that began as a late-night conversation into something tangible in front of a live audience.</p>
                     <div class="blog-full"><p>The experience was equal parts nerve-wracking and exciting. I left with new insights, stronger connections, and a clearer vision for helping students buy, sell, and connect more easily on campus. As launch approached, our focus remained on refining the platform, testing features, and building meaningful partnerships.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7389647286383030272/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -470,7 +453,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">October 2025</span>
                     </div>
-                    <h3 class="blog-title">September Recap: Leadership, Learning &amp; New Partnerships</h3>
+                    <h2 class="blog-title">September Recap: Leadership, Learning &amp; New Partnerships</h2>
                     <p class="blog-excerpt">I started the month by competing in the Deloitte Case Competition, then hosted a Financial Literacy Lab as VP of the African Students Association — and ASA even landed a partnership with Bumble.</p>
                     <div class="blog-full">
                         <p>The Deloitte Case Competition had my team working to solve a complex business problem under tight deadlines. It was an energizing experience that prompted us to think strategically, communicate effectively, and deliver a solution rooted in both data and creativity.</p>
@@ -490,7 +473,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">September 2025</span>
                     </div>
-                    <h3 class="blog-title">ASA Cookout: Community in Full Color</h3>
+                    <h2 class="blog-title">ASA Cookout: Community in Full Color</h2>
                     <p class="blog-excerpt">As Vice President of the UNC African Students Association, I'm proud of the community we continue to build at UNC. Our annual Cookout brought together students, alumni, and friends to share food, laughter, and culture.</p>
                     <div class="blog-full">
                         <p>Big thank you to everyone who came out and made it such a memorable day. The energy said it all — ASA is just getting started this year!</p>
@@ -507,7 +490,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">August 2025</span>
                     </div>
-                    <h3 class="blog-title">DaVita Sophomore Leadership Summit</h3>
+                    <h2 class="blog-title">DaVita Sophomore Leadership Summit</h2>
                     <p class="blog-excerpt">I had the incredible opportunity to attend the DaVita Kidney Care Sophomore Leadership Summit in Denver — selected from a pool of 250+ applicants to explore my passion for the intersection of business and healthcare.</p>
                     <div class="blog-full">
                         <p>The Summit was packed with meaningful conversations, hands-on learning, and a case competition that challenged us to think critically and collaborate effectively. I had the privilege of working with an amazing team — Noah Yu, Nyla Eve Charles, Hannah Hykes, and Catherine Wang — during the case competition. Our teamwork and shared curiosity made the experience all the more rewarding.</p>
@@ -526,7 +509,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">August 2025</span>
                     </div>
-                    <h3 class="blog-title">Wrapping Up at the NC Department of State Treasurer</h3>
+                    <h2 class="blog-title">Wrapping Up at the NC Department of State Treasurer</h2>
                     <p class="blog-excerpt">I completed my summer internship as a Financial Technology Intern at the North Carolina Department of State Treasurer — an enriching, eye-opening look at how technology is transforming public finance.</p>
                     <div class="blog-full">
                         <p>Over the course of the internship, I had the opportunity to work on several meaningful projects, including examining financial data to ensure accuracy and compliance across internal systems, assisting in the streamlining of data workflows to improve efficiency and transparency, and exploring digital tools and platforms that support the department's financial operations.</p>
@@ -541,7 +524,7 @@
                 <!-- June 2025 — Treasurer internship -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">June 2025</span></div>
-                    <h3 class="blog-title">Joining the NC Department of State Treasurer</h3>
+                    <h2 class="blog-title">Joining the NC Department of State Treasurer</h2>
                     <p class="blog-excerpt">I began a new role as a Finance Intern with the North Carolina Department of State Treasurer.</p>
                     <div class="blog-full"><p>The opportunity opened a new chapter at the intersection of finance, technology, and public service—and laid the foundation for a summer of practical learning.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7343045395725316096/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -553,7 +536,7 @@
                         <span class="blog-tag">Milestones</span>
                         <span class="blog-date">June 2025</span>
                     </div>
-                    <h3 class="blog-title">Accepted into Computer Science at UNC</h3>
+                    <h2 class="blog-title">Accepted into Computer Science at UNC</h2>
                     <p class="blog-excerpt">I was incredibly excited to share that I'd been accepted into the Computer Science major at UNC Chapel Hill — a major step in combining technology and business through a dual path with Kenan-Flagler.</p>
                     <div class="blog-full">
                         <p>I'm passionate about exploring where these two worlds intersect: whether it's building data-driven products, driving innovation, or leading in the tech industry with both technical and strategic insight.</p>
@@ -568,7 +551,7 @@
                 <!-- May 2025 — Zellit launch story -->
                 <article class="blog-card" data-category="entrepreneurship">
                     <div class="blog-card-top"><span class="blog-tag">Entrepreneurship</span><span class="blog-date">May 2025</span></div>
-                    <h3 class="blog-title">Introducing Zellit: A Marketplace Built for Students</h3>
+                    <h2 class="blog-title">Introducing Zellit: A Marketplace Built for Students</h2>
                     <p class="blog-excerpt">What began as a conversation among friends became Zellit, a mobile-first marketplace where verified college students can buy and sell within their campus community.</p>
                     <div class="blog-full"><p>We wanted to make student resale safer, smarter, and more relevant—without strangers or spam. With .edu verification, campus geofencing, and AI-driven discovery, Zellit was designed around the way students actually connect and transact.</p><p>Launching my first startup venture taught me how an everyday frustration can become a product vision when a team is willing to listen, build, and iterate.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7331657662595510273/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -577,7 +560,7 @@
                 <!-- May 2025 — Redwoods selection -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">May 2025</span></div>
-                    <h3 class="blog-title">Selected for DaVita's Redwoods Program</h3>
+                    <h2 class="blog-title">Selected for DaVita's Redwoods Program</h2>
                     <p class="blog-excerpt">I was selected to join DaVita's Redwoods Leadership Development Program at its Denver headquarters.</p>
                     <div class="blog-full"><p>The three-day experience offered the chance to strengthen leadership and analytical skills through case challenges, conversations with senior leaders, and connections with Redwoods alumni and an ambitious peer cohort.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7330585627945570306/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -586,7 +569,7 @@
                 <!-- May 2025 — ASA VP -->
                 <article class="blog-card" data-category="leadership">
                     <div class="blog-card-top"><span class="blog-tag">Leadership</span><span class="blog-date">May 2025</span></div>
-                    <h3 class="blog-title">Becoming Vice President of UNC ASA</h3>
+                    <h2 class="blog-title">Becoming Vice President of UNC ASA</h2>
                     <p class="blog-excerpt">I began a new leadership role as Vice President of the UNC African Students Association.</p>
                     <div class="blog-full"><p>The role gave me an opportunity to help build community, celebrate African cultures, and create experiences where students could connect and feel a stronger sense of belonging.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7329923690962300928/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -598,7 +581,7 @@
                         <span class="blog-tag">Leadership</span>
                         <span class="blog-date">April 2025</span>
                     </div>
-                    <h3 class="blog-title">Moderating at the Black Innovators Conference</h3>
+                    <h2 class="blog-title">Moderating at the Black Innovators Conference</h2>
                     <p class="blog-excerpt">I was honored to participate in the Black Innovators Conference at UNC Kenan-Flagler, where I moderated the engineering &amp; tech panel exploring the future of technology and strategies for Black professionals to thrive.</p>
                     <div class="blog-full">
                         <p>Afterwards, I attended an insightful panel hosted by LaShawnda Rodgers, Najauna White, Sekou Bermiss, and Farad Ali. Key takeaways:</p>
@@ -622,7 +605,7 @@
                         <span class="blog-tag">Global</span>
                         <span class="blog-date">February 2025</span>
                     </div>
-                    <h3 class="blog-title">Yale Africa Innovation Symposium</h3>
+                    <h2 class="blog-title">Yale Africa Innovation Symposium</h2>
                     <p class="blog-excerpt">I attended the Yale Africa Innovation Symposium, a program dedicated to empowering African entrepreneurs who strive to create lasting change, as part of the UNC cohort.</p>
                     <div class="blog-full">
                         <p>I was assigned to a case study led by Augustine K. Degorl II, where we tackled the challenge of addressing educational disparities in Uganda. Our task was to design a hypothetical LMS system that could function offline while remaining accessible and equitable.</p>
@@ -638,7 +621,7 @@
                 <!-- February 2025 — Student Union AV Coordinator -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">February 2025</span></div>
-                    <h3 class="blog-title">Stepping Up as an Audio Visual Coordinator</h3>
+                    <h2 class="blog-title">Stepping Up as an Audio Visual Coordinator</h2>
                     <p class="blog-excerpt">I began a new position as Audio Visual Coordinator at the UNC Student Union.</p>
                     <div class="blog-full"><p>The role expanded my responsibility for supporting campus events and strengthened the technical, communication, and problem-solving skills I had developed as an AV assistant.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7297355092985274368/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -650,7 +633,7 @@
                         <span class="blog-tag">Milestones</span>
                         <span class="blog-date">December 2024</span>
                     </div>
-                    <h3 class="blog-title">Selected as an MLT Career Prep Fellow</h3>
+                    <h2 class="blog-title">Selected as an MLT Career Prep Fellow</h2>
                     <p class="blog-excerpt">I was proud to announce my selection as an MLT Career Prep Fellow for the Class of 2027.</p>
                     <div class="blog-full">
                         <p>Management Leadership for Tomorrow is a transformative organization dedicated to bridging the critical college-to-career transition gap. By preparing people of color to excel in high-trajectory jobs, MLT not only supports individual success but also creates lasting upward socioeconomic mobility for Fellows, their families, and their communities.</p>
@@ -665,7 +648,7 @@
                 <!-- October 2024 — Kenan-Flagler community -->
                 <article class="blog-card" data-category="milestones">
                     <div class="blog-card-top"><span class="blog-tag">Milestones</span><span class="blog-date">October 2024</span></div>
-                    <h3 class="blog-title">Proud to Be Part of Kenan-Flagler</h3>
+                    <h2 class="blog-title">Proud to Be Part of Kenan-Flagler</h2>
                     <p class="blog-excerpt">I was grateful to be part of a community recognized among the nation's leading undergraduate business programs.</p>
                     <div class="blog-full"><p>The recognition reinforced how fortunate I felt to learn alongside ambitious classmates and faculty in a program committed to excellence across finance, management, marketing, and real estate.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7256092478682939393/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -677,7 +660,7 @@
                         <span class="blog-tag">Milestones</span>
                         <span class="blog-date">October 2024</span>
                     </div>
-                    <h3 class="blog-title">Morehead-Cain Sophomore Selection Finalist</h3>
+                    <h2 class="blog-title">Morehead-Cain Sophomore Selection Finalist</h2>
                     <p class="blog-excerpt">Honored to have been a finalist for the Morehead-Cain Foundation Sophomore Selection — a program that identifies UNC sophomores who have demonstrated exceptional scholarship, leadership, and character.</p>
                     <div class="blog-full">
                         <p>Grateful for the opportunity to meet such talented peers. A huge thank you to the selection committee, alumni, and the entire Morehead-Cain community for making the experience so meaningful.</p>
@@ -694,7 +677,7 @@
                         <span class="blog-tag">Milestones</span>
                         <span class="blog-date">October 2024</span>
                     </div>
-                    <h3 class="blog-title">A New Chapter: UNC Kenan-Flagler</h3>
+                    <h2 class="blog-title">A New Chapter: UNC Kenan-Flagler</h2>
                     <p class="blog-excerpt">I was thrilled to announce my acceptance into the UNC Kenan-Flagler Business School — the beginning of a new chapter in my academic and professional journey.</p>
                     <div class="blog-full">
                         <p>I'm incredibly grateful for the support of my family, friends, professors, and mentors who have been with me every step of the way.</p>
@@ -709,7 +692,7 @@
                 <!-- August 2024 — Office of Management and Budget -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">August 2024</span></div>
-                    <h3 class="blog-title">Joining UNC's Office of Management and Budget</h3>
+                    <h2 class="blog-title">Joining UNC's Office of Management and Budget</h2>
                     <p class="blog-excerpt">I joined the Office of Management and Budget at UNC Chapel Hill as a general staff member.</p>
                     <div class="blog-full"><p>The position gave me another opportunity to learn how university operations work behind the scenes while contributing to the campus community.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7231148747219501056/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -718,7 +701,7 @@
                 <!-- August 2024 — Student Union AV -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">August 2024</span></div>
-                    <h3 class="blog-title">Starting as an Audio-Visual Assistant</h3>
+                    <h2 class="blog-title">Starting as an Audio-Visual Assistant</h2>
                     <p class="blog-excerpt">I began a new role as an Audio-Visual Assistant at the UNC Student Union.</p>
                     <div class="blog-full"><p>The role combined hands-on technology with service, teamwork, and the challenge of helping campus events run smoothly.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7229851891868872704/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -730,7 +713,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">August 2024</span>
                     </div>
-                    <h3 class="blog-title">Summer at Apollo Designs</h3>
+                    <h2 class="blog-title">Summer at Apollo Designs</h2>
                     <p class="blog-excerpt">This summer, I had the incredible opportunity to work alongside my friends Ruhan Upadhyaya and Kulp Vyas at Apollo Designs, an FF&amp;E procurement company — an eye-opening dive into sales and business operations.</p>
                     <div class="blog-full">
                         <p>Working at Apollo Designs taught us invaluable skills in sales strategies, client communication, and project management. We had the chance to engage directly with clients and understand their needs. The hands-on experience allowed us to see firsthand how the procurement process works, from initial contact to final delivery.</p>
@@ -745,7 +728,7 @@
                 <!-- July 2024 — Apollo internship announcement -->
                 <article class="blog-card" data-category="career">
                     <div class="blog-card-top"><span class="blog-tag">Career</span><span class="blog-date">July 2024</span></div>
-                    <h3 class="blog-title">Beginning My Internship at Apollo Design</h3>
+                    <h2 class="blog-title">Beginning My Internship at Apollo Design</h2>
                     <p class="blog-excerpt">I was excited to begin a new internship with Apollo Design.</p>
                     <div class="blog-full"><p>The opportunity became an early step in exploring sales, business operations, and the relationships that keep a growing company moving.</p></div>
                     <div class="blog-card-actions"><button class="read-more-btn" onclick="toggleBlogPost(this)">Read more</button><a class="blog-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7221586608796381184/" target="_blank" rel="noopener">View on LinkedIn <i class="fab fa-linkedin"></i></a></div>
@@ -757,7 +740,7 @@
                         <span class="blog-tag">Entrepreneurship</span>
                         <span class="blog-date">July 2024</span>
                     </div>
-                    <h3 class="blog-title">Etornam's Green Clean: A Summer of Hustle</h3>
+                    <h2 class="blog-title">Etornam's Green Clean: A Summer of Hustle</h2>
                     <p class="blog-excerpt">My brother and I embarked on a rewarding journey with our venture, Etornam's Green Clean — providing eco-friendly residential and commercial power washing services in High Point, NC.</p>
                     <div class="blog-full">
                         <p>Together we specialized in driveway and sidewalk cleaning and deck and patio washing. Our commitment to using sustainable products and techniques ensured that we delivered exceptional service while being kind to the environment.</p>
@@ -775,7 +758,7 @@
                         <span class="blog-tag">Career</span>
                         <span class="blog-date">July 2022</span>
                     </div>
-                    <h3 class="blog-title">Where It Started: Cisco's HS Shadow Program</h3>
+                    <h2 class="blog-title">Where It Started: Cisco's HS Shadow Program</h2>
                     <p class="blog-excerpt">I just finished my second week of Cisco's HS Shadow Program — an experience that exposed me to so many different fields for the first time.</p>
                     <div class="blog-full">
                         <p>HR was one of the fields that I thought was just managing office complaints (thanks, Toby Flenderson) until Greg Tesimale showed us how important the role is in his wonderful presentation.</p>
@@ -807,24 +790,12 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-text">
-                    <p>&copy; 2026 Etornam Agbemabiese. All rights reserved.</p>
-                </div>
-                <div class="footer-links">
-                    <a href="index.html">Home</a>
-                    <a href="about.html">About</a>
-                    <a href="experience.html">Experience</a>
-                    <a href="education.html">Education</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="gallery.html">Gallery</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-            </div>
+        <div class="container footer-content">
+            <p>&copy; 2026 Etornam Agbemabiese</p>
+            <a href="#top">Back to top</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>

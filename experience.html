@@ -3,27 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore Etornam Agbemabiese's professional experience, leadership roles, consulting work, and community involvement.">
+    <meta name="description" content="Etornam Agbemabiese's work in consulting, AI strategy, and campus leadership.">
     <title>Experience - Etornam Agbemabiese</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="experience.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;650;700&amp;display=swap" rel="stylesheet">
 </head>
-<body>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
                 <a href="index.html" class="logo-link">
-                    <span class="logo-text">EA</span>
+                    <span class="logo-text">Etornam Agbemabiese</span>
                 </a>
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="index.html" class="nav-link">Home</a>
                 <a href="about.html" class="nav-link">About</a>
-                <a href="experience.html" class="nav-link active">Experience</a>
+                <a href="experience.html" class="nav-link active" aria-current="page">Experience</a>
                 <a href="education.html" class="nav-link">Education</a>
                 <a href="blog.html" class="nav-link">Blog</a>
                 <a href="gallery.html" class="nav-link">Gallery</a>
@@ -37,767 +38,368 @@
         </div>
     </nav>
 
-    <main>
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <div class="hero-greeting">
-                        <span class="greeting-text">My professional journey</span>
-                    </div>
-                    <h1 class="hero-name">
-                        <span class="name-first">Work</span>
-                        <span class="name-last">Experience</span>
-                    </h1>
-                    <div class="hero-description">
-                        <p>I've built a diverse portfolio of experiences that showcase my passion for innovation, leadership, and making a positive impact.</p>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-container">
-                        <img src="Headshot3.jpg" alt="Professional Experience" class="profile-img" style="object-position: center 34%;">
-                        <div class="image-overlay"></div>
-                    </div>
-                </div>
+    <main id="main-content" class="experience-page">
+        <header class="experience-intro container">
+            <div>
+                <h1>Experience</h1>
+                <p>I’m a senior at UNC–Chapel Hill. My recent work spans consulting at Kenan-Flagler and AI strategy at DaVita.</p>
+                <nav class="experience-jump" aria-label="On this page">
+                    <a href="#work">Work</a>
+                    <a href="#leadership">Leadership</a>
+                    <a href="#programs">Programs</a>
+                </nav>
             </div>
-        </div>
-    </section>
+            <img class="experience-portrait" src="Headshot3.jpg" alt="Etornam Agbemabiese" width="220" height="206" decoding="async">
+        </header>
 
-    <!-- Professional Experience Section -->
-    <section class="experience">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Professional Experience</h2>
-                <p class="section-subtitle">Tap on any card to learn more</p>
+        <section class="experience-group container" id="work" aria-labelledby="work-heading">
+            <h2 id="work-heading">Work</h2>
+            <div class="experience-rows">
+                <details class="experience-row" id="project-management-officer" open>
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Project Management Officer</span>
+                            <span class="experience-organization">UNC Kenan-Flagler Undergraduate Business Program</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">December 2026 – Present</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I work with an MBA engagement leader to help a five-person Master of Science in Management consulting team deliver recommendations to a client. I set the work plan, run weekly working sessions, and coach the team on research and executive presentations.</p>
+                    </div>
+                </details>
+                <details class="experience-row" id="davita">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Redwoods Analyst</span>
+                            <span class="experience-organization">DaVita Kidney Care</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">June 2026 – August 2026</span>
+                            <span>Denver, CO</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>During my ten weeks in the Redwoods Leadership Development Program, I interviewed more than 30 stakeholders about where AI could help. I evaluated Microsoft Copilot and Glean, built a framework for prioritizing use cases, and turned the findings into recommendations for leadership.</p>
+                        <p>I also built the Analyst Prompt Bench, a reusable prompt library for common workflows.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Career Intern</span>
+                            <span class="experience-organization">UNC Kenan-Flagler Undergraduate Business Program</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">May 2026 – Present</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I focus on consulting recruitment for the Career Development and Employer Relations team. I develop resources for students and coordinate career events with staff, employers, and fellow interns.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Financial Technology Intern</span>
+                            <span class="experience-organization">North Carolina Department of State Treasurer</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">June 2025 – August 2025</span>
+                            <span>Raleigh, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I helped develop and run technology-driven audit procedures using Excel, SQL, and audit software. I worked with large financial datasets, prepared reports for internal and external audiences, and coordinated with other teams to check data integrity.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Event Staff</span>
+                            <span class="experience-organization">Event Partners Incorporated</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">April 2025 – Present</span>
+                            <span>Durham, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I help set up large events, coordinate logistics, and answer questions from guests.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Audio Visual Coordinator</span>
+                            <span class="experience-organization">UNC Student Union</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">February 2025 – July 2026</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I trained and supervised AV assistants and coordinated equipment and logistics for conferences, performances, meetings, and workshops. I worked with event organizers, university staff, and vendors to set up equipment and resolve problems.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Audio-Visual Assistant</span>
+                            <span class="experience-organization">UNC Student Union</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">August 2024 – February 2025</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I set up and operated AV equipment for meetings and performances, troubleshot issues during events, and maintained the equipment inventory.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Marketing and Sales Intern</span>
+                            <span class="experience-organization">Apollo Designs</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">July 2024 – August 2024</span>
+                            <span>High Point, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I helped market hospitality renovation products, including furnishings and lighting. I developed marketing materials and strategies and helped build relationships with clients and partners.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Food Service Worker</span>
+                            <span class="experience-organization">Salsarita's Fresh Mexican Grill</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">June 2022 – November 2022</span>
+                            <span>High Point, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I served customers, prepared orders, maintained food safety standards, and handled transactions at the register.</p>
+                    </div>
+                </details>
             </div>
-            <div class="experience-cards">
-                <!-- UNC Kenan-Flagler Project Management Officer -->
-                <div class="experience-card featured" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-tasks"></i>
-                            </div>
-                            <h3 class="card-title">UNC Kenan-Flagler</h3>
-                            <p class="card-position">Project Management Officer</p>
-                            <div class="card-meta">
-                                <span class="duration">December 2026 - Present</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Project Management Officer</h3>
-                            <p class="card-company">UNC Kenan-Flagler Undergraduate Business Program</p>
-                            <div class="card-description">
-                                <p>Help a five-person Master of Science in Management consulting team deliver recommendations to a client, in partnership with an MBA engagement leader.</p>
-                                <ul>
-                                    <li>Set the work plan and track milestones</li>
-                                    <li>Lead weekly working sessions and help resolve bottlenecks</li>
-                                    <li>Guide research and coach the team on executive presentations</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        </section>
 
-                <!-- UNC Kenan-Flagler Career Intern -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-briefcase"></i>
-                            </div>
-                            <h3 class="card-title">UNC Kenan-Flagler Undergraduate Business Program</h3>
-                            <p class="card-position">Career Intern</p>
-                            <div class="card-meta">
-                                <span class="duration">May 2026 - Present</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Career Intern</h3>
-                            <p class="card-company">UNC Kenan-Flagler Undergraduate Business Program</p>
-                            <div class="card-description">
-                                <p>Selected as a UBP Career Intern with a special focus on consulting for the Career Development and Employer Relations team.</p>
-                                <ul>
-                                    <li>Support career programming and recruiting initiatives</li>
-                                    <li>Develop professional development resources for consulting recruitment</li>
-                                    <li>Collaborate with staff, employers, and fellow career interns</li>
-                                    <li>Coordinate events to strengthen student engagement</li>
-                                </ul>
-                            </div>
-                        </div>
+        <section class="experience-group container" id="leadership" aria-labelledby="leadership-heading">
+            <h2 id="leadership-heading">Leadership &amp; Projects</h2>
+            <div class="experience-rows">
+                <details class="experience-row" id="student-ai-advisory-group">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Member</span>
+                            <span class="experience-organization">Student AI Advisory Group</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">Fall 2026</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I joined UNC Kenan-Flagler's inaugural advisory group to help the school think through responsible AI use in business classes. We discussed how students can evaluate AI output and explain decisions they make with it, skills they'll need at work.</p>
                     </div>
-                </div>
-
-                <!-- DaVita Redwoods Analyst -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-robot"></i>
-                            </div>
-                            <h3 class="card-title">DaVita Kidney Care</h3>
-                            <p class="card-position">Redwoods Analyst</p>
-                            <div class="card-meta">
-                                <span class="duration">June 2026 - August 2026</span>
-                                <span class="location">Denver, CO</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Redwoods Analyst</h3>
-                            <p class="card-company">DaVita Kidney Care</p>
-                            <div class="card-description">
-                                <p>Spent ten weeks on an AI strategy project through DaVita's Redwoods Leadership Development Program.</p>
-                                <ul>
-                                    <li>Interviewed more than 30 stakeholders to identify where AI could help</li>
-                                    <li>Evaluated Microsoft Copilot and Glean and built a framework to prioritize use cases</li>
-                                    <li>Built the Analyst Prompt Bench, a library of reusable prompts for common workflows</li>
-                                    <li>Translated findings into recommendations for leadership</li>
-                                </ul>
-                            </div>
-                        </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Vice President</span>
+                            <span class="experience-organization">UNC Minority Business Student Alliance</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">June 2025 – June 2026</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I organized networking and professional development programs for minority students at Kenan-Flagler and helped connect students with career opportunities.</p>
                     </div>
-                </div>
-
-                <!-- Financial Technology Intern -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-building"></i>
-                            </div>
-                            <h3 class="card-title">North Carolina Department of State Treasurer</h3>
-                            <p class="card-position">Financial Technology Intern</p>
-                            <div class="card-meta">
-                                <span class="duration">June 2025 - August 2025</span>
-                                <span class="location">Raleigh, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Financial Technology Intern</h3>
-                            <p class="card-company">North Carolina Department of State Treasurer</p>
-                            <div class="card-description">
-                                <p>Assist in technology-driven audit procedures and work with large financial datasets using Excel, SQL, and audit software.</p>
-                                <ul>
-                                    <li>Develop and execute technology-driven audit procedures</li>
-                                    <li>Work with large financial datasets using Excel, SQL, and audit software</li>
-                                    <li>Prepare reports for internal and external stakeholders</li>
-                                    <li>Collaborate with cross-functional teams to ensure data integrity</li>
-                                </ul>
-                            </div>
-                        </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Vice President</span>
+                            <span class="experience-organization">UNC African Students Association</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">May 2025 – May 2026</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I led the executive board in planning cultural, educational, and networking events, including the sold-out Africa Night. I helped manage the budget and create opportunities for members to meet and work together.</p>
                     </div>
-                </div>
-
-                <!-- UNC Student Union Coordinator -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-university"></i>
-                            </div>
-                            <h3 class="card-title">UNC Student Union</h3>
-                            <p class="card-position">Audio Visual Coordinator</p>
-                            <div class="card-meta">
-                                <span class="duration">February 2025 - July 2026</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Audio Visual Coordinator</h3>
-                            <p class="card-company">UNC Student Union</p>
-                            <div class="card-description">
-                                <p>Supervised and trained AV assistants and coordinated logistics for conferences, performances, meetings, and workshops.</p>
-                                <ul>
-                                    <li>Oversaw equipment setup and troubleshooting</li>
-                                    <li>Worked with event organizers, university staff, and vendors</li>
-                                </ul>
-                            </div>
-                        </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Finance Committee</span>
+                            <span class="experience-organization">UNC Student Government</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">August 2024 – May 2025</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I supported the director with budgeting and financial planning. I helped draft budget proposals, allocate funds for student initiatives, and improve office procedures.</p>
                     </div>
-                </div>
-
-                <!-- UNC Student Union Assistant -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-video"></i>
-                            </div>
-                            <h3 class="card-title">UNC Student Union</h3>
-                            <p class="card-position">Audio-Visual Assistant</p>
-                            <div class="card-meta">
-                                <span class="duration">August 2024 - February 2025</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Audio-Visual Assistant</h3>
-                            <p class="card-company">UNC Student Union</p>
-                            <div class="card-description">
-                                <p>Setting up, operating, and troubleshooting audio-visual equipment for various events.</p>
-                                <ul>
-                                    <li>Set up and operate audio-visual equipment</li>
-                                    <li>Troubleshoot technical issues during events</li>
-                                    <li>Provide technical support for meetings and performances</li>
-                                    <li>Maintain and organize AV equipment inventory</li>
-                                </ul>
-                            </div>
-                        </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Outreach Coordinator</span>
+                            <span class="experience-organization">UNC Black in Tech</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">May 2024 – May 2025</span>
+                            <span>Chapel Hill, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I represented the organization at executive meetings and kept in touch with partners and sponsors. I also worked with the finance, programming, and public relations committees on budgets, logistics, and event promotion.</p>
                     </div>
-                </div>
-
-                <!-- Event Partners -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-calendar-alt"></i>
-                            </div>
-                            <h3 class="card-title">Event Partners Incorporated</h3>
-                            <p class="card-position">Event Staff</p>
-                            <div class="card-meta">
-                                <span class="duration">April 2025 - Present</span>
-                                <span class="location">Durham, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Event Staff</h3>
-                            <p class="card-company">Event Partners Incorporated</p>
-                            <div class="card-description">
-                                <p>Provide high-quality customer service and ensure welcoming guest experiences at large-scale events.</p>
-                                <ul>
-                                    <li>Provide exceptional customer service at events</li>
-                                    <li>Ensure welcoming guest experiences</li>
-                                    <li>Coordinate event logistics and setup</li>
-                                    <li>Handle guest inquiries and support</li>
-                                </ul>
-                            </div>
-                        </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Team Leader</span>
+                            <span class="experience-organization">Cisco Hackathon</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">July 2022</span>
+                            <span>Raleigh, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I led a team that built a website for online education and presented it to industry judges.</p>
                     </div>
-                </div>
-
-                <!-- Apollo Designs -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-palette"></i>
-                            </div>
-                            <h3 class="card-title">Apollo Designs</h3>
-                            <p class="card-position">Marketing and Sales Intern</p>
-                            <div class="card-meta">
-                                <span class="duration">July 2024 - August 2024</span>
-                                <span class="location">High Point, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Marketing and Sales Intern</h3>
-                            <p class="card-company">Apollo Designs</p>
-                            <div class="card-description">
-                                <p>Actively marketed renovation solutions for the hospitality industry, focusing on high-quality furnishings and light fixtures.</p>
-                                <ul>
-                                    <li>Market renovation solutions for hospitality industry</li>
-                                    <li>Focus on high-quality furnishings and light fixtures</li>
-                                    <li>Develop marketing strategies and materials</li>
-                                    <li>Build client relationships and partnerships</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Salsarita's -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-utensils"></i>
-                            </div>
-                            <h3 class="card-title">Salsarita's Fresh Mexican Grill</h3>
-                            <p class="card-position">Food Service Worker</p>
-                            <div class="card-meta">
-                                <span class="duration">June 2022 - November 2022</span>
-                                <span class="location">High Point, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Food Service Worker</h3>
-                            <p class="card-company">Salsarita's Fresh Mexican Grill</p>
-                            <div class="card-description">
-                                <p>Delivered exceptional customer service in a fast-paced environment with efficient food preparation.</p>
-                                <ul>
-                                    <li>Deliver exceptional customer service</li>
-                                    <li>Efficient food preparation and assembly</li>
-                                    <li>Maintain cleanliness and food safety standards</li>
-                                    <li>Handle cash transactions and point-of-sale system</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
+                </details>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Leadership & Entrepreneurship Section -->
-    <section class="leadership-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Leadership & Entrepreneurship</h2>
-                <p class="section-subtitle">Tap on any card to learn more</p>
+        <section class="experience-group container" id="programs" aria-labelledby="programs-heading">
+            <h2 id="programs-heading">Fellowships &amp; Programs</h2>
+            <div class="experience-rows">
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">VCIC Fellow</span>
+                            <span class="experience-organization">VCIC Fellows Program</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">January 2026 – March 2026</span>
+                            <span>UNC Kenan-Flagler</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>As a fellow at UNC Kenan-Flagler, I evaluated startup pitches and practiced due diligence by assessing business models and market positioning. During regional trips to Houston and Salt Lake City, I observed investor meetings and founder pitches.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">STAR Program Consultant</span>
+                            <span class="experience-organization">STAR Program</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">December 2025 – May 2026</span>
+                            <span>UNC Kenan-Flagler</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>In a semester-long UNC Kenan-Flagler engagement, my team evaluated mixed-reality tools for technical service operations. I researched vendors and spoke with stakeholders, then helped assess usability, technical fit, scalability, and readiness. We presented our final recommendation to client leadership.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Fellow</span>
+                            <span class="experience-organization">Durham Institute for Responsible Citizenship</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">September 2025 – Present</span>
+                            <span>Durham, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>Through the Institute for Responsible Citizenship's yearlong Durham Collegiate Institute, I attend leadership and professional development workshops with a cohort of Black male college students from the region and learn from local leaders and mentors.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">MLT Scholar</span>
+                            <span class="experience-organization">Management Leadership for Tomorrow</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">November 2024 – Present</span>
+                            <span>Remote</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I attend workshops on career planning and leadership and connect with other fellows and professionals.</p>
+                    </div>
+                </details>
+                <details class="experience-row">
+                    <summary>
+                        <span class="experience-title">
+                            <span class="experience-role">Externship Participant</span>
+                            <span class="experience-organization">Cisco Shadow Program</span>
+                        </span>
+                        <span class="experience-meta">
+                            <span class="experience-date">July 2022</span>
+                            <span>Raleigh, NC</span>
+                        </span>
+                        <span class="experience-disclosure" aria-hidden="true"></span>
+                    </summary>
+                    <div class="experience-description">
+                        <p>I shadowed Cisco professionals across several departments and took part in networking and cybersecurity workshops.</p>
+                    </div>
+                </details>
             </div>
-            <div class="experience-cards">
-                <!-- UNC Kenan-Flagler Student AI Advisory Group -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-lightbulb"></i>
-                            </div>
-                            <h3 class="card-title">Student AI Advisory Group</h3>
-                            <p class="card-position">Member</p>
-                            <div class="card-meta">
-                                <span class="duration">Fall 2026</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Student AI Advisory Group Member</h3>
-                            <p class="card-company">UNC Kenan-Flagler Undergraduate Business Program</p>
-                            <div class="card-description">
-                                <p>Joined the inaugural group to help shape how UNC Kenan-Flagler approaches AI in undergraduate business education.</p>
-                                <ul>
-                                    <li>Explored responsible AI use in the classroom and the skills students will need at work</li>
-                                    <li>Discussed how students can evaluate AI output and explain the decisions they make with it</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- UNC African Students Association -->
-                <div class="experience-card featured" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-users"></i>
-                            </div>
-                            <h3 class="card-title">UNC African Students Association</h3>
-                            <p class="card-position">Vice President</p>
-                            <div class="card-meta">
-                                <span class="duration">May 2025 - May 2026</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Vice President</h3>
-                            <p class="card-company">UNC African Students Association</p>
-                            <div class="card-description">
-                                <p>Led the executive board in designing cultural, educational, and networking events with strategic planning and budget management, closing out my tenure with a sold-out Africa Night.</p>
-                                <ul>
-                                    <li>Led executive board in event design and planning</li>
-                                    <li>Strategic planning and budget management</li>
-                                    <li>Organized Africa Night, a sold-out celebration of African culture and storytelling</li>
-                                    <li>Built networking opportunities for members</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Minority Business Student Alliance -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-chart-line"></i>
-                            </div>
-                            <h3 class="card-title">UNC Minority Business Student Alliance</h3>
-                            <p class="card-position">Vice President</p>
-                            <div class="card-meta">
-                                <span class="duration">June 2025 - June 2026</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Vice President</h3>
-                            <p class="card-company">UNC Minority Business Student Alliance</p>
-                            <div class="card-description">
-                                <p>Built community for minority students at Kenan-Flagler Business School through networking and professional development.</p>
-                                <ul>
-                                    <li>Facilitated networking opportunities</li>
-                                    <li>Organized professional development programs</li>
-                                    <li>Supported career advancement initiatives</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- UNC Black in Tech -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-laptop-code"></i>
-                            </div>
-                            <h3 class="card-title">UNC Black in Tech</h3>
-                            <p class="card-position">Outreach Coordinator</p>
-                            <div class="card-meta">
-                                <span class="duration">May 2024 - May 2025</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Outreach Coordinator</h3>
-                            <p class="card-company">UNC Black in Tech</p>
-                            <div class="card-description">
-                                <p>Represent the organization by attending executive meetings and maintaining communication with external partners and sponsors.</p>
-                                <ul>
-                                    <li>Attend executive meetings and maintain communication with external partners and sponsors</li>
-                                    <li>Coordinate with the Finance Committee on budget matters</li>
-                                    <li>Support the Programming Committee on event logistics</li>
-                                    <li>Collaborate with Public Relations to market events</li>
-                                    <li>Ensure consistent communication between the BiT team and other organizations to strengthen partnerships and visibility</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- UNC Student Government -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-landmark"></i>
-                            </div>
-                            <h3 class="card-title">UNC Student Government</h3>
-                            <p class="card-position">Finance Committee</p>
-                            <div class="card-meta">
-                                <span class="duration">August 2024 - May 2025</span>
-                                <span class="location">Chapel Hill, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Finance Committee</h3>
-                            <p class="card-company">UNC Student Government</p>
-                            <div class="card-description">
-                                <p>Supported the Director in managing budget and financial planning, ensuring fiscal policies and procedures strengthened the organization's financial health.</p>
-                                <ul>
-                                    <li>Supported the Director in managing budget and financial planning</li>
-                                    <li>Ensured fiscal policies and procedures strengthened the organization's financial health</li>
-                                    <li>Collaborated with peers to allocate funds effectively for student initiatives</li>
-                                    <li>Contributed to budget proposals and funding strategies</li>
-                                    <li>Helped set new standards for the evolving role of the office</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cisco Hackathon -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <h3 class="card-title">Cisco Hackathon</h3>
-                            <p class="card-position">Team Leader</p>
-                            <div class="card-meta">
-                                <span class="duration">July 2022</span>
-                                <span class="location">Raleigh, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Team Leader</h3>
-                            <p class="card-company">Cisco Hackathon</p>
-                            <div class="card-description">
-                                <p>Led a team in a prestigious Cisco Hackathon, creating an innovative website to revolutionize online education.</p>
-                                <ul>
-                                    <li>Led team in prestigious hackathon</li>
-                                    <li>Created innovative website for online education</li>
-                                    <li>Developed technical solutions</li>
-                                    <li>Presented project to industry judges</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Programs & Recognition Section -->
-    <section class="programs-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Programs & Recognition</h2>
-                <p class="section-subtitle">Tap on any card to learn more</p>
-            </div>
-            <div class="experience-cards">
-                <!-- VCIC Fellows Program -->
-                <div class="experience-card featured" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-chart-line"></i>
-                            </div>
-                            <h3 class="card-title">VCIC Fellows Program</h3>
-                            <p class="card-position">VCIC Fellow</p>
-                            <div class="card-meta">
-                                <span class="duration">January 2026 - March 2026</span>
-                                <span class="location">UNC Kenan-Flagler</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">VCIC Fellow</h3>
-                            <p class="card-company">VCIC Fellows Program - UNC Kenan-Flagler</p>
-                            <div class="card-description">
-                                <p>Selected as a VCIC Fellow through a competitive application process, gaining hands-on exposure to venture capital through live pitch evaluations, due diligence simulations, and travel to entrepreneurial hubs in Houston and Salt Lake City.</p>
-                                <ul>
-                                    <li>Analyzed early-stage startups by assessing business models and market positioning</li>
-                                    <li>Observed real VC partner meetings and founder pitch sessions</li>
-                                    <li>Traveled to Houston and Salt Lake City for regional VC immersion</li>
-                                    <li>Strengthened understanding of investment decision-making and early-stage evaluation</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- STAR Program -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <h3 class="card-title">STAR Program</h3>
-                            <p class="card-position">STAR Program Consultant</p>
-                            <div class="card-meta">
-                                <span class="duration">December 2025 - May 2026</span>
-                                <span class="location">UNC Kenan-Flagler</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">STAR Program Consultant</h3>
-                            <p class="card-company">STAR Program - UNC Kenan-Flagler</p>
-                            <div class="card-description">
-                                <p>Selected for UNC Kenan-Flagler's competitive STAR consulting program, where student teams advise corporate partners on complex, real-world business challenges. Completed a semester-long engagement evaluating next-generation mixed-reality solutions for technical service operations.</p>
-                                <ul>
-                                    <li>Conducted market and vendor research and gathered stakeholder insights</li>
-                                    <li>Developed qualitative and quantitative criteria to assess solutions</li>
-                                    <li>Assessed usability, technical fit, scalability, and implementation readiness</li>
-                                    <li>Presented the team's final strategy and recommendation to client leadership</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Management Leadership for Tomorrow -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-briefcase"></i>
-                            </div>
-                            <h3 class="card-title">Management Leadership for Tomorrow</h3>
-                            <p class="card-position">MLT Scholar</p>
-                            <div class="card-meta">
-                                <span class="duration">November 2024 - Present</span>
-                                <span class="location">Remote</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">MLT Scholar</h3>
-                            <p class="card-company">Management Leadership for Tomorrow</p>
-                            <div class="card-description">
-                                <p>Engaging in comprehensive workshops focused on career navigation and leadership development.</p>
-                                <ul>
-                                    <li>Comprehensive career navigation workshops</li>
-                                    <li>Leadership development programs</li>
-                                    <li>Professional networking opportunities</li>
-                                    <li>Career advancement strategies</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Durham Institute for Responsible Citizenship -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-users"></i>
-                            </div>
-                            <h3 class="card-title">Durham Institute for Responsible Citizenship</h3>
-                            <p class="card-position">Fellow</p>
-                            <div class="card-meta">
-                                <span class="duration">September 2025 - Present</span>
-                                <span class="location">Durham, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Fellow</h3>
-                            <p class="card-company">Durham Institute for Responsible Citizenship</p>
-                            <div class="card-description">
-                                <p>As a Fellow in the Durham Collegiate Institute of the Institute for Responsible Citizenship, I am part of a yearlong program that brings together some of the most talented African American male college students in the region.</p>
-                                <ul>
-                                    <li>Engage in leadership and professional development workshops</li>
-                                    <li>Connect with influential leaders and mentors</li>
-                                    <li>Build a strong brotherhood with other scholars in my cohort</li>
-                                    <li>Participate in a yearlong program focused on responsible citizenship</li>
-                                    <li>Develop leadership skills alongside talented peers from the region</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cisco Shadow Program -->
-                <div class="experience-card" onclick="flipCard(this)">
-                    <div class="card-inner">
-                        <div class="card-front">
-                            <div class="card-icon">
-                                <i class="fas fa-network-wired"></i>
-                            </div>
-                            <h3 class="card-title">Cisco Shadow Program</h3>
-                            <p class="card-position">Externship Participant</p>
-                            <div class="card-meta">
-                                <span class="duration">July 2022</span>
-                                <span class="location">Raleigh, NC</span>
-                            </div>
-                            <div class="flip-hint">
-                                <i class="fas fa-hand-pointer"></i>
-                                <span>Tap to learn more</span>
-                            </div>
-                        </div>
-                        <div class="card-back">
-                            <h3 class="card-title">Externship Participant</h3>
-                            <p class="card-company">Cisco Shadow Program</p>
-                            <div class="card-description">
-                                <p>Shadowed professionals across various departments and participated in workshops on networking and cybersecurity.</p>
-                                <ul>
-                                    <li>Shadowed professionals across various departments</li>
-                                    <li>Participated in networking workshops</li>
-                                    <li>Learned about cybersecurity practices</li>
-                                    <li>Gained insight into corporate operations</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
+        </section>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-text">
-                    <p>&copy; 2026 Etornam Agbemabiese. All rights reserved.</p>
-                </div>
-                <div class="footer-links">
-                    <a href="index.html">Home</a>
-                    <a href="about.html">About</a>
-                    <a href="experience.html">Experience</a>
-                    <a href="education.html">Education</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="gallery.html">Gallery</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-            </div>
+        <div class="container footer-content">
+            <p>&copy; 2026 Etornam Agbemabiese</p>
+            <a href="#top">Back to top</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>

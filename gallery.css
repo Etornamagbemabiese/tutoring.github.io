@@ -1,0 +1,209 @@
+.gallery-hero {
+    padding-block: clamp(3rem, 7vw, 6rem) clamp(2.5rem, 5vw, 4.5rem);
+    scroll-margin-top: 5rem;
+}
+
+.gallery-hero-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 5rem);
+}
+
+.gallery-intro h1 {
+    margin: 0 0 1rem;
+    font: 400 clamp(3.15rem, 7vw, 6rem) / 0.99 var(--serif, Georgia, serif);
+}
+
+.gallery-intro p {
+    max-width: 28ch;
+    margin: 0;
+    color: var(--muted, #50616a);
+    font-size: clamp(1rem, 1.6vw, 1.2rem);
+}
+
+.year-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.year-jump a {
+    display: inline-block;
+    padding-block: 0.3rem;
+    color: var(--blue, #245a77);
+    font-size: 0.875rem;
+    text-decoration: underline;
+    text-underline-offset: 0.24em;
+}
+
+.gallery-cover {
+    margin: 0;
+}
+
+.gallery-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.gallery-cover figcaption {
+    margin-top: 0.5rem;
+    color: var(--muted, #50616a);
+    font-size: 0.8rem;
+}
+
+.year-gallery {
+    padding-bottom: clamp(2.5rem, 6vw, 5rem);
+    scroll-margin-top: 5rem;
+}
+
+.year-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.35rem 1rem;
+    margin-bottom: 1.25rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--rule, #cdc9bf);
+}
+
+.year-heading h2 {
+    margin: 0;
+    font: 400 clamp(2rem, 4.2vw, 3.25rem) / 1.05 var(--serif, Georgia, serif);
+}
+
+.year-heading p {
+    margin: 0;
+    color: var(--muted, #50616a);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.photo-grid {
+    --photo-gap: clamp(0.55rem, 1.25vw, 1rem);
+    columns: 3;
+    column-gap: var(--photo-gap);
+}
+
+.photo-tile {
+    display: block;
+    width: 100%;
+    margin: 0 0 var(--photo-gap);
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    break-inside: avoid;
+    cursor: zoom-in;
+}
+
+.photo-tile img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.photo-tile:hover img {
+    opacity: 0.9;
+}
+
+.photo-tile:focus-visible {
+    outline: 2px solid var(--blue, #245a77);
+    outline-offset: 3px;
+}
+
+.gallery-lightbox {
+    --viewer-gutter: clamp(0.75rem, 3vw, 2rem);
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    display: grid;
+    grid-template: "previous image next" / auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--viewer-gutter);
+    padding: calc(3rem + var(--viewer-gutter)) var(--viewer-gutter) var(--viewer-gutter);
+    background: rgb(14 23 30 / 97%);
+}
+
+.gallery-lightbox[hidden],
+.photo-tile[hidden] {
+    display: none;
+}
+
+.gallery-lightbox figure {
+    grid-area: image;
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    margin: 0;
+}
+
+.gallery-lightbox img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100vh - 8rem);
+    max-height: calc(100dvh - 8rem);
+    object-fit: contain;
+}
+
+.lightbox-close,
+.lightbox-nav {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 1px solid rgb(255 255 255 / 44%);
+    border-radius: 0.125rem;
+    color: #fff;
+    background: transparent;
+    font: 400 1.35rem / 1 var(--sans, system-ui, sans-serif);
+    cursor: pointer;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: var(--viewer-gutter);
+    right: var(--viewer-gutter);
+}
+
+.lightbox-prev { grid-area: previous; }
+.lightbox-next { grid-area: next; }
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+    background: rgb(255 255 255 / 14%);
+}
+
+.lightbox-close:focus-visible,
+.lightbox-nav:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (min-width: 76rem) {
+    .photo-grid { columns: 4; }
+}
+
+@media (max-width: 47rem) {
+    .gallery-hero-content { grid-template-columns: minmax(0, 1fr); }
+    .photo-grid { columns: 2; }
+}
+
+@media (max-width: 34rem) {
+    .gallery-lightbox {
+        grid-template: "image image" minmax(0, 1fr) "previous next" auto / 1fr 1fr;
+    }
+
+    .gallery-lightbox img {
+        max-height: calc(100vh - 9rem);
+        max-height: calc(100dvh - 9rem);
+    }
+
+    .lightbox-prev { justify-self: start; }
+    .lightbox-next { justify-self: end; }
+}
