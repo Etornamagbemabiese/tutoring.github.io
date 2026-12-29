@@ -46,6 +46,8 @@ details p { margin-top:.8rem; }
 }
 </style>
 <script defer src="../script.js?v=2"></script>
+<link rel="stylesheet" href="examples.css">
+<script defer src="examples.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -58,6 +60,7 @@ details p { margin-top:.8rem; }
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="#examples" class="nav-link">Examples</a>
+                <a href="#tools" class="nav-link">AI tools</a>
                 <a href="#pricing" class="nav-link">Pricing</a>
                 <a href="#faq" class="nav-link">FAQ</a>
                 <a href="#contact" class="nav-link">Get a quote</a>
@@ -89,11 +92,59 @@ details p { margin-top:.8rem; }
 </div></section>
 <section id="examples"><div class="container">
 <p class="tag">More examples</p><h2 class="section-title">What could you automate?</h2>
+<div class="showcase">
+<h3>From a website visit to a garden consultation</h3>
+<p>Compare two homepages for a fictional landscaping company. AI can turn a long list of services into a short introduction, then help customers find a time without trading emails.</p>
+<div class="preview-grid">
+<div>
+<div class="views" role="group" aria-label="Website version">
+<button type="button" aria-pressed="false" aria-controls="old">Before</button>
+<button type="button" aria-pressed="true" aria-controls="new">After · AI redesign</button>
+</div>
+<div class="window">
+<div class="address">● &nbsp; ● &nbsp; ● &emsp; meadow.example</div>
+<div class="old-site" id="old" hidden>
+<b>MEADOW GARDEN SERVICES</b>
+Welcome to our website!
+<p>Design | Installation | Maintenance | Planting | Mulching | Seasonal cleanup</p>
+<p>For more information or to schedule a visit, call us during office hours.</p>
+</div>
+<div class="garden" id="new">
+<svg viewBox="0 0 600 330" aria-hidden="true">
+<circle cx="485" cy="120" r="77" fill="#f2bb78"/>
+<path fill="#a9b493" d="M600 126Q485 135 406 224T120 330H600Z"/>
+<path fill="#587c60" d="M600 200Q484 172 330 330H600Z"/>
+<g fill="#285745"><ellipse cx="516" cy="176" rx="22" ry="122"/><ellipse cx="561" cy="197" rx="16" ry="95"/><ellipse cx="470" cy="230" rx="15" ry="70"/></g>
+<path fill="#153f34" d="M600 250Q525 222 468 274T222 330H600Z"/>
+<path d="M310 330Q505 295 428 268T456 231Q350 251 389 270T195 330Z" fill="#efc99b"/>
+</svg>
+<div><strong>Meadow</strong><h4>A garden that<br>feels like home.</h4>
+<p>Garden design and planting in High Point, NC</p>
+<button type="button" id="visit">Find a visit time →</button></div>
+</div></div></div>
+<div id="scheduler">
+<h3>Try an AI scheduling example</h3>
+<p>This simulation uses a sample calendar. No appointment will be booked.</p>
+<label for="request">Choose a customer request</label>
+<select id="request">
+<option>“Any morning this week?”</option>
+<option>“After 3 on Wednesday?”</option>
+<option>“Do you have Saturday?”</option>
+</select>
+<div aria-live="polite"><p id="reply"></p><div id="slots"></div><p id="result"></p></div>
+</div></div></div>
+<h3>More small business workflows</h3>
 <div class="grid">
 <article><span class="num">01 / Salon</span><h3>Appointment reminders</h3><p>When a booking hits the calendar, schedule a reminder email with a rescheduling link. If the client cancels, stop the reminder.</p></article>
 <article><span class="num">02 / Creative agency</span><h3>Client onboarding</h3><p>Once a contract is signed, create a project folder, assign kickoff tasks and send the client a welcome email with an intake form.</p></article>
 <article><span class="num">03 / Online shop</span><h3>AI-assisted replies</h3><p>Sort questions by topic and use AI to draft replies from your store policies. Your team reviews each draft and handles exceptions before anything goes out.</p></article>
 </div></div></section>
+<section id="tools" class="container">
+<p class="tag">AI proficiency</p><h2 class="section-title">AI tools I use</h2>
+<div class="grid">
+<article><span class="num">Research &amp; operations</span><h3>Microsoft Copilot &amp; Glean</h3><p>I use these tools to prototype workflows, like finding an internal policy and turning it into a checklist for staff.</p></article>
+<article><span class="num">Websites &amp; automation</span><h3>Codex &amp; Claude</h3><p>I use these tools to draft website copy, build interactive prototypes and test how a workflow handles exceptions, like a fully booked Saturday.</p></article>
+</div></section>
 <section id="pricing" class="container">
 <p class="tag">Project pricing · USD</p><h2 class="section-title">Start with one recurring task.</h2>
 <p>Tell me what triggers it, which apps you use and what should happen next. We’ll agree on the scope, milestones and price in writing before work begins.</p>
