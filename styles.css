@@ -129,6 +129,7 @@ button {
 }
 
 .nav-link {
+    white-space: nowrap;
     color: var(--muted);
     font-size: 0.87rem;
     font-weight: 550;
