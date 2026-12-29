@@ -5,81 +5,77 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Revive Consulting Services | Small Business Automation</title>
 <meta name="description" content="Automate lead follow-up, bookings and client onboarding with Etornam Agbemabiese. Explore sample workflows and project pricing from $350.">
+<link rel="stylesheet" href="../styles.css?v=3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;650;700&amp;display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-:root{--ink:#102f29;--green:#075a45;--lime:#dcfa85;--paper:#fafaf4;--line:#d3dcd3}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Arial,sans-serif}
-.wrap{width:min(1160px,90%);margin:auto}
-a{color:inherit;text-underline-offset:4px}
-header,.row,nav,.logo,.actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-header,.row{justify-content:space-between}
-header{padding:23px 0;border-bottom:1px solid var(--line)}
-.logo{gap:10px;text-decoration:none;font-size:30px;letter-spacing:-1.5px;font-weight:700;line-height:1}
-.logo small{display:block;font-size:11px;letter-spacing:.03em;margin-top:4px}
-nav{font-size:15px}
-nav a{text-decoration:none}
-nav a:hover{text-decoration:underline}
-.btn,button{display:inline-flex;align-items:center;justify-content:center;gap:20px;border:none;background:var(--green);color:white;padding:15px 22px;border-radius:32px;font:600 15px Arial;text-decoration:none;cursor:pointer}
-.btn:hover,button:hover{filter:brightness(.91)}
-.hero,.split{display:grid;grid-template-columns:1.15fr 1fr;gap:6%;align-items:center}
-section{padding:84px 0}
-.tag,.num{font:700 12px/1.5 monospace;text-transform:uppercase;letter-spacing:.11em;color:var(--green)}
-h1,h2,h3,p{margin:0 0 20px}
-h1,h2{font-weight:500;line-height:1.03;letter-spacing:-.055em;text-wrap:balance}
-h1{font-size:clamp(52px,5.7vw,83px);margin:22px 0}
-em{font-family:Georgia,serif;color:var(--green);font-weight:400}
-h2{font-size:clamp(38px,4vw,58px)}
-h3{font-size:24px;letter-spacing:-.04em;line-height:1.2}
-.hero p{font-size:19px;max-width:49ch;margin-bottom:32px}
-.actions{font-size:15px;font-weight:bold}
-.demo{background:radial-gradient(#ffffff24 1px,transparent 1px) 0 0/18px 18px,var(--ink);color:white;border-radius:28px;padding:clamp(22px,3vw,44px)}
-.demo .tag,.dark .tag{color:var(--lime)}
-.demo h3{margin:14px 0 26px;font-size:29px}
-ol{list-style:none;padding:0;margin:0}
-li{background:var(--paper);color:var(--ink);padding:15px;display:flex;align-items:center;gap:14px;border-radius:13px;position:relative;font-size:15px}
-li+li{margin-top:21px}
-li+li:before{content:"";position:absolute;bottom:100%;left:34px;height:21px;border-left:2px dashed var(--lime)}
-li b{display:block;font-size:16px}
-li svg{width:40px;padding:9px;background:#e2ede7;border-radius:11px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
-li.done svg,button,.dark .btn{background:var(--lime);color:var(--ink)}
-li.done:after{content:"✓";margin-left:auto;color:var(--green);font-weight:bold}
-button{margin-top:24px;width:100%}
-.tint{background:#e9efe7}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:42px}
-article{border-top:1px solid #aabdb2;padding-top:22px}
-article h3{margin:16px 0}
-article p{font-size:16px}
-.price{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;padding:26px;background:white}
-.price strong{font-size:40px;letter-spacing:-2px}
-.price a{margin-top:auto;font-weight:bold}
-.note,footer{font-size:14px}
-.note{margin:24px 0 0}
-.split{align-items:start;grid-template-columns:2fr 3fr}
-details{border-top:1px solid #adbbb0;padding:18px 0}
-summary{font-weight:bold;cursor:pointer}
-details p{margin:14px 0 0}
-.dark{background:var(--ink);color:white}
-.dark p{max-width:56ch}
-.dark h2{margin-top:20px}
-.dark a{overflow-wrap:anywhere;max-width:100%}
-footer{padding:26px 0}
-@media(max-width:950px){.hero,.split{grid-template-columns:1fr;gap:36px}.grid{grid-template-columns:1fr}.demo{max-width:600px}section{padding:52px 0}nav{gap:16px}header{gap:18px}.price{padding:22px}}
-@media(max-width:620px){nav{width:100%;justify-content:space-between;font-size:14px;gap:8px}nav .btn{padding:10px 12px;font-size:13px}.actions{gap:16px}h1{font-size:clamp(43px,12vw,60px)}.hero p{font-size:17px}.demo{padding:20px}li{font-size:14px;padding:12px;gap:10px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+section { padding-block:var(--section-space); }
+section + section { border-top:1px solid var(--rule); }
+.hero,.split { display:grid; grid-template-columns:1.15fr 1fr; gap:clamp(2rem,6vw,5rem); align-items:center; }
+.hero-name { margin-top:1rem; font-size:clamp(3rem,7vw,6.8rem); line-height:.96; }
+em { font-style:normal; color:var(--blue); }
+.tag,.num,.note { color:var(--muted); font-size:.88rem; }
+.tag,.num { color:var(--blue); font-weight:600; }
+.section-title,.demo h3 { margin-block:.65rem 1.35rem; }
+.demo { padding:clamp(1.2rem,3vw,2.4rem); background:var(--washed-blue); }
+.demo h3,.price strong { font:400 2.3rem/1.05 var(--serif); }
+ol { list-style:none; padding:0; margin:0 0 1.2rem; }
+li { border-top:1px solid var(--rule); display:flex; gap:1rem; align-items:center; padding:.85rem 0; font-size:.9rem; color:var(--muted); }
+li b { display:block; color:var(--ink); }
+li svg { width:23px; flex:none; stroke:var(--blue); fill:none; stroke-width:1.5; }
+li.done:after { content:"✓"; color:var(--blue); margin-left:auto; }
+.demo button { font-family:inherit; cursor:pointer; }
+.grid { margin-top:2rem; }
+article { display:grid; grid-template-columns:1fr 1.25fr 2fr; gap:1rem; border-top:1px solid var(--rule); padding:1.6rem 0; }
+article p,.split p:not(.tag),section>.container>p:not(.tag) { color:var(--muted); max-width:45rem; }
+.price strong { color:var(--blue); }
+.price a { grid-column:3; font-size:.92rem; font-weight:600; }
+.note { margin-top:1rem; }
+.split { align-items:start; grid-template-columns:2fr 3fr; }
+details { border-top:1px solid var(--rule); padding:1rem 0; }
+summary { font-weight:600; cursor:pointer; }
+details p { margin-top:.8rem; }
+.hero-actions a { overflow-wrap:anywhere; max-width:100%; }
+@media(max-width:53rem) {
+ .hero,.split,article { grid-template-columns:minmax(0,1fr); }
+ article { gap:.5rem; }
+ .price a { grid-column:auto; }
+ .logo-link { font-size:clamp(1.12rem,5.7vw,1.6rem); }
+ .hero-name { font-size:clamp(2.65rem,11vw,5rem); }
+}
 </style>
+<script defer src="../script.js?v=2"></script>
 </head>
 <body>
-<header class="wrap">
-<a class="logo" href="./"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#075a45"/><path d="M8 32Q9 10 34 10Q34 34 8 32M8 32L26 17" fill="#dcfa85" stroke="#075a45" stroke-width="2"/></svg><span>Revive<small>Consulting Services</small></span></a>
-<nav><a href="#examples">Examples</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Get a quote ↗</a></nav>
-</header>
-<main>
-<section class="hero wrap">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="./" class="logo-link">
+                    <span class="logo-text">Revive Consulting Services</span>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#examples" class="nav-link">Examples</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Get a quote</a>
+                <a href="../" class="nav-link">Portfolio ↗</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="nav-menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+<main id="main-content">
+<section class="hero container">
 <div><div class="tag">Small business automation</div>
-<h1>Spend less time<br>on <em>busywork.</em></h1>
-<p>I connect the tools your business already uses so new leads get a reply, appointments get confirmed, and your team knows who needs a follow-up.</p>
-<div class="actions"><a class="btn" href="#contact">Request a quote ↗</a><a href="#pricing">See pricing ↓</a></div></div>
+<h1 class="hero-name">Spend less time<br>on <em>busywork.</em></h1>
+<p class="hero-description">I connect the tools your business already uses so new leads get a reply, appointments get confirmed, and your team knows who needs a follow-up.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#contact">Request a quote ↗</a><a href="#pricing">See pricing ↓</a></div></div>
 <div class="demo">
 <div class="tag">Interactive example · Home services</div>
 <h3>From inquiry to follow-up</h3>
@@ -89,17 +85,17 @@ footer{padding:26px 0}
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 21 3l-7 18-3-7-8-2Zm8 2L21 3"/></svg><span><b>Confirmation sent</b>“Thanks, Maya! We’ll call to schedule.”</span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span><b>Callback assigned</b>Your estimator gets a task for today.</span></li>
 </ol>
-<button type="button" aria-live="polite">▶ Run sample workflow</button>
+<button class="btn btn-primary" type="button" aria-live="polite">▶ Run sample workflow</button>
 </div></section>
-<section class="tint" id="examples"><div class="wrap">
-<p class="tag">More examples</p><h2>What could you automate?</h2>
+<section id="examples"><div class="container">
+<p class="tag">More examples</p><h2 class="section-title">What could you automate?</h2>
 <div class="grid">
 <article><span class="num">01 / Salon</span><h3>Appointment reminders</h3><p>When a booking hits the calendar, schedule a reminder email with a rescheduling link. If the client cancels, stop the reminder.</p></article>
 <article><span class="num">02 / Creative agency</span><h3>Client onboarding</h3><p>Once a contract is signed, create a project folder, assign kickoff tasks and send the client a welcome email with an intake form.</p></article>
 <article><span class="num">03 / Online shop</span><h3>AI-assisted replies</h3><p>Sort questions by topic and use AI to draft replies from your store policies. Your team reviews each draft and handles exceptions before anything goes out.</p></article>
 </div></div></section>
-<section id="pricing" class="wrap">
-<p class="tag">Project pricing · USD</p><h2>Start with one recurring task.</h2>
+<section id="pricing" class="container">
+<p class="tag">Project pricing · USD</p><h2 class="section-title">Start with one recurring task.</h2>
 <p>Tell me what triggers it, which apps you use and what should happen next. We’ll agree on the scope, milestones and price in writing before work begins.</p>
 <div class="grid">
 <article class="price"><h3>Single workflow</h3><span>Starting at</span><strong>$350</strong><p>Connect a trigger to one action, like adding each website inquiry to a spreadsheet.</p><a href="mailto:eagbemabiese16@gmail.com?subject=Revive%20quote%20-%20Single%20workflow">Ask about one workflow ↗</a></article>
@@ -108,8 +104,8 @@ footer{padding:26px 0}
 </div>
 <p class="note">These are starting prices per project. The quote will identify any separate software subscriptions or usage fees.</p>
 </section>
-<section class="tint" id="faq"><div class="wrap split">
-<div><p class="tag">Working together</p><h2>Questions &amp; refunds</h2></div>
+<section id="faq"><div class="container split">
+<div><p class="tag">Working together</p><h2 class="section-title">Questions &amp; refunds</h2></div>
 <div>
 <details open id="refunds"><summary>What’s the refund policy?</summary><p>Cancel before work begins for a full refund. Once work has started, you’ll receive a refund for any unused milestones you’ve paid for. To cancel, <a href="mailto:eagbemabiese16@gmail.com?subject=Revive%20refund%20request">email me</a> with your business name and project details so we can review the milestones together.</p></details>
 <details><summary>Can I keep my existing tools?</summary><p>We’ll check what your apps and subscription plans support before you commit. For example, your booking app may already connect to Google Calendar, so you may only need a reminder rule.</p></details>
@@ -117,14 +113,14 @@ footer{padding:26px 0}
 <details><summary>Do I need AI for every workflow?</summary><p>No. Fixed rules work well for reminders and record updates. AI can help when a task involves interpreting text, like summarizing an inquiry for someone to review.</p></details>
 <details><summary>What happens after launch?</summary><p>We’ll specify the handoff, support period and any ongoing maintenance costs in your quote so you know who handles changes if an app or process changes.</p></details>
 </div></div></section>
-<section class="dark" id="contact"><div class="wrap">
-<div class="tag">Request a quote</div><h2>What do you keep doing by hand?</h2>
+<section id="contact"><div class="container">
+<div class="tag">Request a quote</div><h2 class="section-title">What do you keep doing by hand?</h2>
 <p>I’m Etornam Agbemabiese, the person behind Revive Consulting Services. Email me the task, how often you do it and the tools you use. A made-up example is perfect. Please leave out passwords and private customer details.</p>
-<div class="actions"><a class="btn" href="mailto:eagbemabiese16@gmail.com?subject=Revive%20project%20inquiry&amp;body=Business%3A%20%0ATask%3A%20%0AFrequency%3A%20%0ATools%3A%20">Start an email ↗</a><a href="mailto:eagbemabiese16@gmail.com">eagbemabiese16@gmail.com</a></div></div></section>
+<div class="hero-actions"><a class="btn btn-primary" href="mailto:eagbemabiese16@gmail.com?subject=Revive%20project%20inquiry&amp;body=Business%3A%20%0ATask%3A%20%0AFrequency%3A%20%0ATools%3A%20">Start an email ↗</a><a href="mailto:eagbemabiese16@gmail.com">eagbemabiese16@gmail.com</a></div></div></section>
 </main>
-<footer class="wrap row"><span>© Revive Consulting Services</span><a href="#refunds">Refund policy</a><a href="../index.html">Etornam’s portfolio ↗</a></footer>
+<footer class="footer"><div class="container footer-content"><span>© Revive Consulting Services</span><a href="#refunds">Refund policy</a><a href="../index.html">Etornam’s portfolio ↗</a></div></footer>
 <script>
-const run = document.querySelector('button');
+const run = document.querySelector('.demo button');
 const steps = [...document.querySelectorAll('.demo li')];
 run.addEventListener('click', async () => {
   run.disabled = true;
